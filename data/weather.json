@@ -8,29 +8,29 @@
       "id": 800,
       "main": "Clear",
       "description": "clear sky",
-      "icon": "01d"
+      "icon": "01n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 11.34,
-    "feels_like": 10.51,
-    "temp_min": 10.27,
-    "temp_max": 12.27,
-    "pressure": 1021,
-    "humidity": 76,
-    "sea_level": 1021,
-    "grnd_level": 1018
+    "temp": 8.48,
+    "feels_like": 7.37,
+    "temp_min": 6.72,
+    "temp_max": 9.6,
+    "pressure": 1024,
+    "humidity": 92,
+    "sea_level": 1024,
+    "grnd_level": 1021
   },
   "visibility": 10000,
   "wind": {
-    "speed": 3.6,
-    "deg": 220
+    "speed": 2.06,
+    "deg": 180
   },
   "clouds": {
-    "all": 1
+    "all": 5
   },
-  "dt": 1795963514,
+  "dt": 1795990852,
   "sys": {
     "type": 2,
     "id": 2075535,
@@ -42,5 +42,5 @@
   "id": 2643743,
   "name": "London",
   "cod": 200,
-  "_last_updated_utc": "2026-11-29T14:52:03.082Z"
+  "_last_updated_utc": "2026-11-29T22:24:23.276Z"
 }
