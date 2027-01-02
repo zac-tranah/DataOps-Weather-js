@@ -6974,3 +6974,5 @@ timestamp,city,temperature,description
 2027-01-01T21:55:05.786Z,London,1.84,broken clouds
 2027-01-02T02:21:23.784Z,London,0.98,few clouds
 2027-01-02T02:21:23.787Z,London,0.98,few clouds
+2027-01-02T11:00:35.400Z,London,2.95,scattered clouds
+2027-01-02T11:00:35.403Z,London,2.95,scattered clouds
